@@ -1,0 +1,25 @@
+{
+  "name": "鲸学英语 WhaleLearn",
+  "short_name": "鲸学英语",
+  "description": "给大学生用的英语学习小站：背单词、练听力、精读文章、写作文、做测验，学习记录存在本地。",
+  "lang": "zh-CN",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f7fc",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
