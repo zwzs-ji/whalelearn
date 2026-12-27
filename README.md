@@ -2,6 +2,8 @@
 
 一个给大学生用的英语学习小站：背单词、练听力、精读文章、写作文、做测验。学习记录存在你自己的浏览器里，不用注册，也不用联网。
 
+在线访问：<https://zwzs-ji.github.io/whalelearn/>
+
 ## 预览
 
 ![桌面端首页](assets/preview-home.png)
